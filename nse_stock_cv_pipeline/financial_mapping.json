@@ -1,0 +1,10 @@
+{
+  "revenue": ["RevenueFromOperations", "RevenueFromOperationsGross", "RevenueFromOperationsNet", "TotalIncome", "Turnover"],
+  "ebitda": ["EarningsBeforeInterestTaxDepreciationAmortisation", "ProfitBeforeDepreciationInterestAndTax", "EBITDA"],
+  "net_profit": ["ProfitLossForPeriod", "ProfitLoss", "ProfitAfterTax", "ProfitForPeriod"],
+  "eps_basic": ["BasicEarningsLossPerShare", "BasicEarningsPerShare"],
+  "total_assets": ["Assets", "TotalAssets"],
+  "total_debt": ["Borrowings", "TotalBorrowings", "NonCurrentBorrowings", "CurrentBorrowings"],
+  "cash_and_cash_equivalents": ["CashAndCashEquivalents", "CashAndCashEquivalentsAtCarryingValue"],
+  "operating_cash_flow": ["NetCashFlowsFromUsedInOperatingActivities", "NetCashFromUsedInOperatingActivities"]
+}
